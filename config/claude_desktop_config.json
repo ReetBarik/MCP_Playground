@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "chatbot-mcp": {
+      "command": "python",
+      "args": ["-m", "chatbot_mcp.server"],
+      "env": {
+        "ARGO_USERNAME": "your-anl-username-here",
+        "ARGO_ENV": "prod"
+      }
+    }
+  }
+}

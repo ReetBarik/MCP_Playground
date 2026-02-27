@@ -1,0 +1,6 @@
+mcp>=1.0.0
+fastmcp>=0.1.0
+requests>=2.31.0
+arxiv>=2.1.0
+pypdf>=4.0.0
+beautifulsoup4>=4.12.0
